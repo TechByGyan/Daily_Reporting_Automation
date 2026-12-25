@@ -1,0 +1,5 @@
+# local only
+backups/
+__pycache__/
+~$*
+*_saving.xlsx
